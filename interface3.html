@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindie - Vue Kanban</title>
+  <link rel="stylesheet" href="interface3.css">
+</head>
+<body>
+  <!-- Barre supérieure -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <!-- Bouton Projets → interface2.html -->
+      <a href="interface2.html" class="back-btn">← Projets</a>
+      <h1>Projet WebZ - Mindie</h1>
+    </div>
+    <div class="navbar-right">
+      <!-- Nouvelle tâche → interface4.html -->
+      <a href="interface4.html"><button class="btn-primary">+ Nouvelle tâche</button></a>
+      <span class="user">👤 Ahmed</span>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main class="kanban-container">
+    <!-- Colonne À faire -->
+    <section class="kanban-column todo">
+      <div class="column-header">
+        <h2>📝 À faire</h2>
+        <span class="count">3</span>
+      </div>
+
+      <article class="task-card">
+        <h3>Créer la maquette Figma</h3>
+        <p>Esquisser le design initial du tableau de bord.</p>
+        <div class="meta">
+          <span>📅 09 nov 2025</span>
+          <span class="priority high">Haute</span>
+        </div>
+      </article>
+
+      <article class="task-card">
+        <h3>Rédiger la documentation</h3>
+        <p>Faire la section “Installation & Usage”.</p>
+        <div class="meta">
+          <span>📅 10 nov 2025</span>
+          <span class="priority medium">Moyenne</span>
+        </div>
+      </article>
+
+      <article class="task-card">
+        <h3>Configurer GitHub</h3>
+        <p>Initialiser le dépôt et les branches principales.</p>
+        <div class="meta">
+          <span>📅 12 nov 2025</span>
+          <span class="priority low">Basse</span>
+        </div>
+      </article>
+
+      <!-- Ajouter tâche → interface4.html -->
+      <a href="interface4.html"><button class="btn-add-task">+ Ajouter tâche</button></a>
+    </section>
+
+    <!-- Colonne En cours -->
+    <section class="kanban-column doing">
+      <div class="column-header">
+        <h2>⚙️ En cours</h2>
+        <span class="count">2</span>
+      </div>
+
+      <article class="task-card">
+        <h3>Implémenter interface1.html</h3>
+        <p>Structure + mise en forme du dashboard principal.</p>
+        <div class="meta">
+          <span>📅 08 nov 2025</span>
+          <span class="priority medium">Moyenne</span>
+        </div>
+      </article>
+
+      <article class="task-card">
+        <h3>Tester la navigation</h3>
+        <p>Vérifier cohérence entre les trois interfaces.</p>
+        <div class="meta">
+          <span>📅 09 nov 2025</span>
+          <span class="priority high">Haute</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Colonne Terminé -->
+    <section class="kanban-column done">
+      <div class="column-header">
+        <h2>✅ Terminé</h2>
+        <span class="count">1</span>
+      </div>
+
+      <article class="task-card completed">
+        <h3>Préparer l’arborescence du projet</h3>
+        <p>Création du dossier `/mindie_project` et sous-dossiers.</p>
+        <div class="meta">
+          <span>📅 07 nov 2025</span>
+          <span class="priority low">Basse</span>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

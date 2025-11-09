@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindie - Vue Calendrier</title>
+  <link rel="stylesheet" href="interface6.css">
+</head>
+<body>
+
+  <!-- Barre supérieure -->
+  <header class="navbar">
+    <h1>📅 Vue Calendrier</h1>
+    <div class="nav-actions">
+      <select class="month-select">
+        <option>Novembre 2025</option>
+        <option>Décembre 2025</option>
+        <option>Janvier 2026</option>
+      </select>
+      <button class="btn-add">+ Nouvelle Tâche</button>
+    </div>
+  </header>
+
+  <!-- Conteneur principal -->
+  <main class="calendar-container">
+
+    <!-- Légende -->
+    <div class="calendar-legend">
+      <span><span class="dot red"></span> Urgent</span>
+      <span><span class="dot yellow"></span> En cours</span>
+      <span><span class="dot green"></span> Terminé</span>
+    </div>
+
+    <!-- Grille du calendrier -->
+    <div class="calendar-grid">
+
+      <div class="day">
+        <div class="date">1</div>
+        <div class="tasks">
+          <span class="task red">Livraison MVP</span>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="date">2</div>
+        <div class="tasks">
+          <span class="task yellow">Revue de code</span>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="date">3</div>
+      </div>
+
+      <div class="day">
+        <div class="date">4</div>
+        <div class="tasks">
+          <span class="task green">Tests validés</span>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="date">5</div>
+        <div class="tasks">
+          <span class="task yellow">Réunion sprint</span>
+          <span class="task red">Fix bug critique</span>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="date">6</div>
+      </div>
+
+      <div class="day">
+        <div class="date">7</div>
+        <div class="tasks">
+          <span class="task green">Maquette finale</span>
+        </div>
+      </div>
+
+      <!-- ... d'autres jours du mois -->
+    </div>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <p>💡 Conseil : cliquez sur un jour pour afficher ses tâches détaillées (dans la version interactive).</p>
+  </footer>
+
+</body>
+</html>

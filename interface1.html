@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mindie - Liste des Projets</title>
+  <link rel="stylesheet" href="interface1.css" />
+</head>
+<body>
+  <!-- Barre supérieure -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <h1>🎨 Mindie</h1>
+    </div>
+    <div class="navbar-right">
+      <input type="text" placeholder="🔍 Rechercher..." class="search-bar" />
+      <span class="icon">🔔</span>
+      <span class="user">👤 Ahmed</span>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main class="main-content">
+    <div class="projects-header">
+      <h2>📁 Mes Projets</h2>
+      <!-- Bouton modifié pour ouvrir interface2.html -->
+      <a href="interface2.html">
+        <button class="btn-primary">+ Nouveau Projet</button>
+      </a>
+    </div>
+
+    <!-- Liste des projets -->
+    <section class="projects-list">
+
+      <!-- Projet 1 -->
+      <article class="project-card purple">
+        <div class="card-header">
+          <h3>🟣 Projet WebZ - Mindie</h3>
+          <span class="menu">⋮</span>
+        </div>
+        <p class="description">
+          Développement d’un assistant IA pour la productivité.
+        </p>
+        <div class="stats">
+          <span>📋 12 tâches</span>
+          <span>✓ 7 complétées</span>
+          <span>⏰ 5 en cours</span>
+        </div>
+        <div class="meta">
+          <span>📅 Deadline : 15 Déc 2025</span>
+          <span>👥 Solo</span>
+        </div>
+        <div class="actions">
+          <button>Ouvrir Projet</button>
+          <button>Modifier</button>
+          <button>Archiver</button>
+        </div>
+      </article>
+
+      <!-- Projet 2 -->
+      <article class="project-card blue">
+        <div class="card-header">
+          <h3>🔵 Études - Algorithmique</h3>
+          <span class="menu">⋮</span>
+        </div>
+        <p class="description">
+          Préparation à l’examen d’algorithmique.
+        </p>
+        <div class="stats">
+          <span>📋 8 tâches</span>
+          <span>✓ 3 complétées</span>
+          <span>⏰ 5 en cours</span>
+        </div>
+        <div class="meta">
+          <span>📅 Deadline : 20 Déc 2025</span>
+          <span>👥 Solo</span>
+        </div>
+        <div class="actions">
+          <button>Ouvrir Projet</button>
+          <button>Modifier</button>
+          <button>Archiver</button>
+        </div>
+      </article>
+
+      <!-- Projet 3 -->
+      <article class="project-card green">
+        <div class="card-header">
+          <h3>🟢 Sport & Santé</h3>
+          <span class="menu">⋮</span>
+        </div>
+        <p class="description">
+          Objectifs fitness et nutrition personnelle.
+        </p>
+        <div class="stats">
+          <span>📋 5 tâches</span>
+          <span>✓ 2 complétées</span>
+          <span>⏰ 3 en cours</span>
+        </div>
+        <div class="meta">
+          <span>📅 Pas de deadline</span>
+          <span>👥 Solo</span>
+        </div>
+        <div class="actions">
+          <button>Ouvrir Projet</button>
+          <button>Modifier</button>
+          <button>Archiver</button>
+        </div>
+      </article>
+
+    </section>
+
+    <div class="archived">
+      📂 Projets archivés (3) <a href="#">Voir →</a>
+    </div>
+  </main>
+</body>
+</html>

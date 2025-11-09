@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindie - Gestion des Tags</title>
+  <link rel="stylesheet" href="interface5.css">
+</head>
+<body>
+
+  <!-- Barre supérieure -->
+  <header class="navbar">
+    <h1>🏷️ Mes Tags</h1>
+    <div class="actions">
+      <input type="text" placeholder="🔍 Rechercher un tag..." class="search-bar">
+      <button class="btn-new">+ Nouveau Tag</button>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main class="tags-container">
+
+    <!-- Section des tags utilisés -->
+    <section class="tags-section">
+      <h2>📌 Tags utilisés (12)</h2>
+      <div class="tags-list">
+
+        <div class="tag-card">
+          <span class="tag-color" style="background-color:#ef4444;"></span>
+          <span class="tag-name">#urgent</span>
+          <span class="tag-count">12 tâches</span>
+          <div class="tag-actions">
+            <button class="btn-edit">✏</button>
+            <button class="btn-delete">🗑</button>
+          </div>
+        </div>
+
+        <div class="tag-card">
+          <span class="tag-color" style="background-color:#facc15;"></span>
+          <span class="tag-name">#backend</span>
+          <span class="tag-count">8 tâches</span>
+          <div class="tag-actions">
+            <button class="btn-edit">✏</button>
+            <button class="btn-delete">🗑</button>
+          </div>
+        </div>
+
+        <div class="tag-card">
+          <span class="tag-color" style="background-color:#22c55e;"></span>
+          <span class="tag-name">#frontend</span>
+          <span class="tag-count">15 tâches</span>
+          <div class="tag-actions">
+            <button class="btn-edit">✏</button>
+            <button class="btn-delete">🗑</button>
+          </div>
+        </div>
+
+        <div class="tag-card">
+          <span class="tag-color" style="background-color:#3b82f6;"></span>
+          <span class="tag-name">#design</span>
+          <span class="tag-count">6 tâches</span>
+          <div class="tag-actions">
+            <button class="btn-edit">✏</button>
+            <button class="btn-delete">🗑</button>
+          </div>
+        </div>
+
+        <div class="tag-card">
+          <span class="tag-color" style="background-color:#8b5cf6;"></span>
+          <span class="tag-name">#testing</span>
+          <span class="tag-count">4 tâches</span>
+          <div class="tag-actions">
+            <button class="btn-edit">✏</button>
+            <button class="btn-delete">🗑</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section des tags épinglés -->
+    <section class="pinned-tags">
+      <h2>📍 Tags épinglés</h2>
+      <div class="pinned-list">
+        <span class="pinned-tag" style="background-color:#ef4444;">#urgent</span>
+        <span class="pinned-tag" style="background-color:#facc15;">#backend</span>
+        <span class="pinned-tag" style="background-color:#22c55e;">#frontend</span>
+        <span class="pinned-tag" style="background-color:#3b82f6;">#design</span>
+      </div>
+      <button class="btn-pin">+ Épingler un tag</button>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <p>💡 Astuce : Utilisez les tags pour filtrer vos tâches dans la vue Kanban ou Liste.</p>
+  </footer>
+
+</body>
+</html>

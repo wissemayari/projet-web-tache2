@@ -1,0 +1,196 @@
+/* --- Styles généraux --- */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  color: #333;
+}
+
+/* --- Barre de navigation --- */
+.navbar {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.navbar h1 {
+  font-size: 22px;
+  color: #111;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-bar {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.btn-new {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-new:hover {
+  background-color: #4f46e5;
+}
+
+/* --- Conteneur principal --- */
+.tags-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+/* --- Section des tags --- */
+.tags-section {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  margin-bottom: 30px;
+}
+
+.tags-section h2 {
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: #4f46e5;
+}
+
+/* --- Liste des tags --- */
+.tags-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tag-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f9fafb;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 10px 14px;
+  transition: all 0.2s ease;
+}
+
+.tag-card:hover {
+  background-color: #f3f4f6;
+}
+
+.tag-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.tag-name {
+  flex: 1;
+  font-weight: 600;
+}
+
+.tag-count {
+  color: #666;
+  font-size: 13px;
+  margin-right: 12px;
+}
+
+.tag-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 4px;
+  opacity: 0.7;
+}
+
+.tag-actions button:hover {
+  opacity: 1;
+}
+
+/* --- Tags épinglés --- */
+.pinned-tags {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.pinned-tags h2 {
+  font-size: 18px;
+  color: #4f46e5;
+  margin-bottom: 12px;
+}
+
+.pinned-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.pinned-tag {
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.btn-pin {
+  background-color: #e5e7eb;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-pin:hover {
+  background-color: #d1d5db;
+}
+
+/* --- Pied de page --- */
+.footer {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin: 30px 0;
+}
+
+.footer p {
+  margin: 0;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .tag-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .pinned-list {
+    flex-direction: column;
+    gap: 6px;
+  }
+}

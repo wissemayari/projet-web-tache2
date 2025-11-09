@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindie - Détails de la Tâche</title>
+  <link rel="stylesheet" href="interface4.css">
+</head>
+<body>
+  <!-- Barre supérieure -->
+  <header class="navbar">
+    <button class="back-btn">← Retour au projet</button>
+    <h1>Détails de la Tâche</h1>
+  </header>
+
+  <!-- Contenu principal -->
+  <main class="task-container">
+    <section class="task-card">
+      <!-- En-tête -->
+      <div class="task-header">
+        <h2>Créer la maquette Figma</h2>
+        <span class="status in-progress">En cours</span>
+      </div>
+
+      <p class="task-desc">
+        Concevoir la première version de la maquette du tableau de bord Mindie.  
+        Inclure le design du menu, des cartes projets et de la navigation.
+      </p>
+
+      <!-- Détails -->
+      <div class="task-details">
+        <div><strong>📅 Deadline :</strong> 12 nov 2025</div>
+        <div><strong>🏷 Priorité :</strong> <span class="priority high">Haute</span></div>
+        <div><strong>👤 Assigné à :</strong> Ahmed</div>
+        <div><strong>📁 Projet :</strong> Projet WebZ – Mindie</div>
+      </div>
+
+      <!-- Sous-tâches -->
+      <div class="subtasks">
+        <h3>✅ Sous-tâches</h3>
+        <ul>
+          <li><input type="checkbox" checked> Créer les wireframes principaux</li>
+          <li><input type="checkbox"> Ajouter les icônes du menu</li>
+          <li><input type="checkbox"> Finaliser la version mobile</li>
+        </ul>
+      </div>
+
+      <!-- Commentaires -->
+      <div class="comments">
+        <h3>💬 Commentaires</h3>
+        <div class="comment">
+          <span class="author">Ahmed :</span> <span>Première version terminée ! Manque juste les icônes SVG.</span>
+        </div>
+        <div class="comment">
+          <span class="author">Sarra :</span> <span>OK, je peux m’en occuper demain matin.</span>
+        </div>
+
+        <textarea placeholder="Ajouter un commentaire..."></textarea>
+        <button class="btn-comment">Envoyer</button>
+      </div>
+
+      <!-- Actions -->
+      <div class="task-actions">
+        <button class="btn-secondary">Modifier</button>
+        <button class="btn-complete">Marquer comme terminée</button>
+        <button class="btn-delete">Supprimer</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

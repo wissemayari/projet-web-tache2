@@ -1,0 +1,232 @@
+/* --- Styles généraux --- */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #f6f7fb;
+  margin: 0;
+  color: #333;
+}
+
+/* --- Barre supérieure --- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 12px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.navbar h1 {
+  font-size: 20px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* --- Conteneur principal --- */
+.task-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+/* --- Carte tâche --- */
+.task-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 24px;
+}
+
+/* --- En-tête --- */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-header h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #111;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.status.in-progress { background-color: #3b82f6; }
+.status.done { background-color: #10b981; }
+.status.todo { background-color: #8b5cf6; }
+
+/* --- Description --- */
+.task-desc {
+  margin: 12px 0 20px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* --- Détails --- */
+.task-details {
+  background-color: #f9fafb;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  display: grid;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.priority {
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.priority.high {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+.priority.medium {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+.priority.low {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+/* --- Sous-tâches --- */
+.subtasks h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #4f46e5;
+}
+
+.subtasks ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.subtasks li {
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* --- Commentaires --- */
+.comments h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #4f46e5;
+}
+
+.comment {
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.comment .author {
+  font-weight: 600;
+  color: #111;
+}
+
+.comments textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 60px;
+  margin-top: 10px;
+}
+
+.btn-comment {
+  background-color: #6366f1;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-comment:hover {
+  background-color: #4f46e5;
+}
+
+/* --- Actions --- */
+.task-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-secondary {
+  background-color: #e5e7eb;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-complete {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover { background-color: #d1d5db; }
+.btn-complete:hover { background-color: #059669; }
+.btn-delete:hover { background-color: #dc2626; }
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .task-card {
+    padding: 16px;
+  }
+  .task-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .task-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
